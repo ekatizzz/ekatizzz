@@ -45,7 +45,7 @@ I'm Katya, a 3rd-year student at **HSE University (Nizhny Novgorod)**, majoring 
 #### Hackathons 🏆
 
 - **INNOGLOBALHACK 2026 (Innopolis)** — BARS Group challenge: Corporate Telegram Assistant. Developed an AI-powered RAG assistant for answering employee questions based on internal corporate documentation.
-  📜 [View Certificate](https://github.com/ekatizzz/CorporateKnowledgeAssistant/blob/main/docs/certificates/innoglobalhack-2026.pdf)
+  📜 [View Certificate](https://github.com/ekatizzz/CorporateKnowledgeAssistant/blob/main/docs/certificates/innoglobalhack-2026.pdf) · [Project repo](https://github.com/ekatizzz/CorporateKnowledgeAssistant)
 
   **My role: Bot API Developer**
   - Developed Telegram bot functionality using Python and aiogram 3.
@@ -55,7 +55,7 @@ I'm Katya, a 3rd-year student at **HSE University (Nizhny Novgorod)**, majoring 
   - Developed interaction analytics, feedback collection and usage statistics.
 
 - **ML хаКО/тон КОЛЛАБ 2026 (Nizhny Novgorod)** — Built a solution that recommends cashback categories and rates for bank customer segments.
-  [Hackathon case](https://ha-co-ton.onrender.com/#cases) · [Project repo](https://github.com/ekatizzz/CashbackOffer_Optimizer)
+  [Project repo](https://github.com/ekatizzz/CashbackOffer_Optimizer)
 
   **My role: BI / Dashboard Developer**
   - Selected the dashboard tool and set up its environment.
@@ -66,4 +66,4 @@ I'm Katya, a 3rd-year student at **HSE University (Nizhny Novgorod)**, majoring 
 
 | <b align="left">MY TECH STACK 🔧</b> |
 |---|
-| ![Python](https://img.shields.io/badge/Python-white?style=flat&logo=python) ![Java](https://img.shields.io/badge/Java-white?style=flat&logo=openjdk&logoColor=%23464547) ![Swift](https://img.shields.io/badge/Swift-white?style=flat&logo=swift) ![C++](https://img.shields.io/badge/C++-white?style=flat&logo=cplusplus&logoColor=%2300599C) ![SQL](https://img.shields.io/badge/SQL-white?style=flat&logo=postgresql) ![FastAPI](https://img.shields.io/badge/FastAPI-white?style=flat&logo=fastapi) ![Django](https://img.shields.io/badge/Django-white?style=flat&logo=django&logoColor=%23092E20) ![aiogram](https://img.shields.io/badge/aiogram-white?style=flat&logo=telegram&logoColor=%2326A5E4) ![CoreML](https://img.shields.io/badge/CoreML-white?style=flat&logo=apple&logoColor=black) ![UIKit](https://img.shields.io/badge/UIKit-white?style=flat&logo=apple&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-white?style=flat&logo=postgresql) ![Redis](https://img.shields.io/badge/Redis-white?style=flat&logo=redis) ![Docker](https://img.shields.io/badge/Docker-white?style=flat&logo=docker) ![Git](https://img.shields.io/badge/Git-white?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-white?style=flat&logo=github&logoColor=black) ![Xcode](https://img.shields.io/badge/Xcode-white?style=flat&logo=xcode) ![Figma](https://img.shields.io/badge/Figma-white?style=flat&logo=figma) ![Tilda](https://img.shields.io/badge/Tilda-white?style=flat&logo=tilda&logoColor=black) |
+| ![Python](https://img.shields.io/badge/Python-white?style=flat&logo=python) ![Java](https://img.shields.io/badge/Java-white?style=flat&logo=openjdk&logoColor=%23464547) ![Swift](https://img.shields.io/badge/Swift-white?style=flat&logo=swift) ![C++](https://img.shields.io/badge/C++-white?style=flat&logo=cplusplus&logoColor=%2300599C) ![SQL](https://img.shields.io/badge/SQL-white?style=flat&logo=postgresql) ![FastAPI](https://img.shields.io/badge/FastAPI-white?style=flat&logo=fastapi) ![Streamlit](https://img.shields.io/badge/Streamlit-white?style=flat&logo=streamlit) ![Plotly](https://img.shields.io/badge/Plotly-white?style=flat&logo=plotly&logoColor=%233F4F75) ![Django](https://img.shields.io/badge/Django-white?style=flat&logo=django&logoColor=%23092E20) ![aiogram](https://img.shields.io/badge/aiogram-white?style=flat&logo=telegram&logoColor=%2326A5E4) ![CoreML](https://img.shields.io/badge/CoreML-white?style=flat&logo=apple&logoColor=black) ![UIKit](https://img.shields.io/badge/UIKit-white?style=flat&logo=apple&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-white?style=flat&logo=postgresql) ![Redis](https://img.shields.io/badge/Redis-white?style=flat&logo=redis) ![Docker](https://img.shields.io/badge/Docker-white?style=flat&logo=docker) ![Git](https://img.shields.io/badge/Git-white?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-white?style=flat&logo=github&logoColor=black) ![Xcode](https://img.shields.io/badge/Xcode-white?style=flat&logo=xcode) ![Figma](https://img.shields.io/badge/Figma-white?style=flat&logo=figma) ![Tilda](https://img.shields.io/badge/Tilda-white?style=flat&logo=tilda&logoColor=black) |
