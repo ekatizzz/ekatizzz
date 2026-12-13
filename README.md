@@ -30,6 +30,7 @@ I'm Katya, a 3rd-year student at **HSE University (Nizhny Novgorod)**, majoring 
 <details>
 <summary>More projects</summary>
 
+- [Cashback Offer Optimizer](https://github.com/ekatizzz/CashbackOffer_Optimizer) 💳 — Hackathon project for optimizing cashback offers, with an interactive dashboard for categories, rates and budget.
 - [Concept Project 2025](https://github.com/ekatizzz/Concept_Project_2025) 🏡 — Country house interior and architectural concept developed using generative design and 3D visualization
 - [Java Lab 3](https://github.com/ekatizzz/lab3_java) 🚕 — Autonomous taxi management system developed using Java and object-oriented programming
 - [Java Lab 2](https://github.com/ekatizzz/lab2_java) 🌲 — Implementation of data structures including Trie, Graph and a custom List in Java
@@ -49,6 +50,15 @@ I'm Katya, a 3rd-year student at **HSE University (Nizhny Novgorod)**, majoring 
   - Integrated the bot with the backend API.
   - Designed user interaction flows and handled edge cases for messages, files and voice inputs.
   - Developed interaction analytics, feedback collection and usage statistics.
+
+- **ML хаКО/тон КОЛЛАБ 2026 (Nizhny Novgorod)** — Built a solution that recommends cashback categories and rates for bank customer segments.
+  [Hackathon case](https://ha-co-ton.onrender.com/#cases) · [Project repo](https://github.com/ekatizzz/CashbackOffer_Optimizer)
+
+  **My role: BI / Dashboard Developer**
+  - Selected the dashboard tool and set up its environment.
+  - Designed the dashboard with filters for customer group, category and month, plus charts for cashback categories, rates and budget.
+  - Connected test data first, then integrated real data provided by the ML engineer.
+  - Configured interactive filters and verified that the dashboard displayed the results correctly.
 
 
 | <b align="left">MY TECH STACK 🔧</b> |
