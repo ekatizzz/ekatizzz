@@ -13,6 +13,9 @@ I'm Katya, a 3rd-year student at **HSE University (Nizhny Novgorod)**, majoring 
 
 #### Recent Projects 🌱
 
+- [**Cashback Offer Optimizer**](https://github.com/ekatizzz/CashbackOffer_Optimizer) 💳 — ML hackathon project for optimizing bank cashback offers, with an interactive dashboard for customer segments, cashback categories, rates and budget  
+  [Repo](https://github.com/Yushhhik/CashbackOffer_Optimizer) 💻
+
 - [**Corporate Knowledge Assistant**](https://github.com/ekatizzz/CorporateKnowledgeAssistant) 🤖 — AI-powered corporate Telegram assistant developed for INNOGLOBALHACK 2026: RAG-based document search, LLM integration, feedback collection and interaction analytics  
   [Repo](https://github.com/Yushhhik/CorporateKnowledgeAssistant) 💻
 
